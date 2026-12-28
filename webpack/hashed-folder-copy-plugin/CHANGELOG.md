@@ -1,6 +1,11 @@
 # Change Log - @rushstack/hashed-folder-copy-plugin
 
-This log was last generated on Mon, 21 Dec 2026 01:01:45 GMT and should not be manually modified.
+This log was last generated on Mon, 28 Dec 2026 16:20:04 GMT and should not be manually modified.
+
+## 1.3.38
+Mon, 28 Dec 2026 16:20:04 GMT
+
+_Version update only_
 
 ## 1.3.37
 Mon, 21 Dec 2026 01:01:45 GMT

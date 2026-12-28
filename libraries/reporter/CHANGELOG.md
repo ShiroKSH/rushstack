@@ -1,6 +1,11 @@
 # Change Log - @rushstack/rush-reporter
 
-This log was last generated on Mon, 21 Dec 2026 01:01:45 GMT and should not be manually modified.
+This log was last generated on Mon, 28 Dec 2026 16:20:04 GMT and should not be manually modified.
+
+## 0.4.8
+Mon, 28 Dec 2026 16:20:04 GMT
+
+_Version update only_
 
 ## 0.4.7
 Mon, 21 Dec 2026 01:01:45 GMT
